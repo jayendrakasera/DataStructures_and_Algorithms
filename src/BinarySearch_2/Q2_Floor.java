@@ -4,7 +4,7 @@ public class Q2_Floor {
     public static void main(String[] args) {
 
         int[] arr = {2, 3, 5, 9, 14, 16, 18}; // array must be sorted while using binary search.
-        int target = 10;
+        int target = 15;
         int ans = Floor(arr, target);
         System.out.println(ans);
     }

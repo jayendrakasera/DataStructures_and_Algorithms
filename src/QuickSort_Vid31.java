@@ -7,7 +7,7 @@ public class QuickSort_Vid31 {
         System.out.println(Arrays.toString(arr));
     }
 
-    static void sort ( int [] nums, int low, int hi){
+    static void sort (int [] nums, int low, int hi){
         if(low>=hi){
             return;
         }
@@ -19,7 +19,7 @@ public class QuickSort_Vid31 {
 
         while(s <= e){
 
-            while ( nums[s] < pivot){
+            while (nums[s] < pivot){
                 s++;
             }
 
