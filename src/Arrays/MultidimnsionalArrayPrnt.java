@@ -7,7 +7,7 @@ public class MultidimnsionalArrayPrnt {
 
         Scanner in = new Scanner(System.in);
 
-        int[][] arr = new int[3][4];
+        int[][] arr = new int[3][3];
         System.out.println(arr.length); // for no of rows
 
         // input

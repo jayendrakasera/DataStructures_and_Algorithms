@@ -14,7 +14,7 @@ public class String_1 {
         // %s is a string placeholder in java
         // There are many placeholders in java, google placeholders to know about every placeholder.
 
-        // ---> printing alphabets using Strind
+        // ---> printing alphabets using String
         String series = "";
         for (int i = 0; i < 26; i++) {
             char ch = (char) ('a' + i);
@@ -36,6 +36,7 @@ public class String_1 {
 
         // There are many methods that are available to used with String Builder class
         Alphabets.deleteCharAt(0); // It deletes the character at index 0
+        System.out.println(Alphabets);
 
 
         // Some other String methods
