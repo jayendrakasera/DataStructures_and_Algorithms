@@ -1,6 +1,6 @@
 package StacksAndQueues_Vid46;
 
-public class CircularQueue {
+public class CircularQueue_6 {
      protected int[] data;
     private static final int DEFAULT_SIZE = 10;
 
@@ -8,11 +8,11 @@ public class CircularQueue {
     protected int front = 0;
     private int size = 0;
 
-    public CircularQueue(){
+    public CircularQueue_6(){
         this(DEFAULT_SIZE);
     }
 
-    public CircularQueue(int size){
+    public CircularQueue_6(int size){
         this.data = new int[size];
     }
 

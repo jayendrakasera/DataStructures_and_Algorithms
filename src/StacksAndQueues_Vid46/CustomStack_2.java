@@ -1,16 +1,16 @@
 package StacksAndQueues_Vid46;
 
-public class CustomStack_1 {
+public class CustomStack_2 {
         protected int[] data;
         private static final int DEFAULT_SIZE = 10;
 
         int ptr = -1;
 
-        public CustomStack_1(){
+        public CustomStack_2(){
                 this(DEFAULT_SIZE);
 
         }
-        public CustomStack_1(int size){
+        public CustomStack_2(int size){
                 this.data = new int[size];
         }
 
@@ -24,9 +24,9 @@ public class CustomStack_1 {
                 return true;
         }
 
-        public int pop() throws StackException{
+        public int pop() throws StackException_3 {
                 if (isEmpty()){
-                        throw new StackException("Cannot pop from an empty stack!!");
+                        throw new StackException_3("Cannot pop from an empty stack!!");
                 }
                 /* int removed = data[ptr];
                 ptr--;
@@ -35,10 +35,10 @@ public class CustomStack_1 {
                 return data[ptr--];
         }
 
-        public int peek() throws StackException{
+        public int peek() throws StackException_3 {
 
                 if (isEmpty()){
-                        throw new StackException("Cannot peek from an empty stack!!");
+                        throw new StackException_3("Cannot peek from an empty stack!!");
                 }
                 return data[ptr];
         }

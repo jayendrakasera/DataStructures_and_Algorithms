@@ -165,7 +165,7 @@ public class LL {
         tail.next = null;
     }
 
-    // marge two sorted lists, LeetCode que.21 https://leetcode.com/problems/merge-two-sorted-lists/
+    // merge two sorted lists, LeetCode que.21 https://leetcode.com/problems/merge-two-sorted-lists/
     public static LL merge (LL first, LL second){
         Node f = first.head;
         Node s = second.head;

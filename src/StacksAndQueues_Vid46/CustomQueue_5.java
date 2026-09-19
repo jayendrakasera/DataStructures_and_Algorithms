@@ -1,18 +1,16 @@
 package StacksAndQueues_Vid46;
 
-import com.sun.source.tree.BreakTree;
-
-public class CustomQueue {
+public class CustomQueue_5 {
         protected int[] data;
         private static final int DEFAULT_SIZE = 10;
 
         int end = 0;
 
-        public CustomQueue(){
+        public CustomQueue_5(){
             this(DEFAULT_SIZE);
         }
 
-        public CustomQueue(int size){
+        public CustomQueue_5(int size){
             this.data = new int[size];
         }
 
@@ -20,9 +18,9 @@ public class CustomQueue {
             return end == data.length; //end is at last index
         }
 
-        public int peek() throws StackException{
+        public int peek() throws StackException_3 {
             if (isEmpty()){
-                throw new StackException("Cannot peek from an empty stack!!");
+                throw new StackException_3("Cannot peek from an empty stack!!");
             }
             return data[end];
         }

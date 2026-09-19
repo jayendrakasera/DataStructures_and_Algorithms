@@ -1,11 +1,12 @@
 package StacksAndQueues_Vid46;
 
 public class StackMain {
-    public static void main(String[] args) throws StackException {
+    public static void main(String[] args) throws StackException_3 {
+
 
       //  CustomStack_1 stack = new CustomStack_1(5);
 
-        DynamicStack stack = new DynamicStack(5);
+        DynamicStack_4 stack = new DynamicStack_4(5);
      //   CustomStack_1 stack = new DynamicStack(5);  // also possible, can give reference of the parent class.
 
         stack.push(3);

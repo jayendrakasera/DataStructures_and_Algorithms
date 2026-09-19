@@ -2,7 +2,7 @@ package StacksAndQueues_Vid46;
 
 import java.util.*;
 
-public class InBuiltExamples {
+public class InBuiltExamples_1 {
     public static void main(String[] args) {
         // Stack
         System.out.println("This is Stack");

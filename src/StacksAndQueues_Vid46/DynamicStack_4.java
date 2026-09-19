@@ -1,12 +1,12 @@
 package StacksAndQueues_Vid46;
 
-public class DynamicStack extends CustomStack_1{
+public class DynamicStack_4 extends CustomStack_2 {
 
-    public DynamicStack(){
+    public DynamicStack_4(){
         super(); // it will call CustomStack_1() , super keyword call this constructor from the parent class
     }
 
-    public DynamicStack(int size){
+    public DynamicStack_4(int size){
         super(size);  // it will call CustomStack_1(int size) , super keyword call this constructor from the parent class
     }
 

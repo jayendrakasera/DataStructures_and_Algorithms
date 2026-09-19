@@ -1,12 +1,12 @@
 package StacksAndQueues_Vid46;
 
-public class DynamicQueue extends CircularQueue{
+public class DynamicQueue_7 extends CircularQueue_6 {
 
-    public DynamicQueue(){
+    public DynamicQueue_7(){
         super();
     }
 
-    public DynamicQueue(int size){
+    public DynamicQueue_7(int size){
         super(size);
     }
 

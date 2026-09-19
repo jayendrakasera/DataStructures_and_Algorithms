@@ -3,7 +3,7 @@ package StacksAndQueues_Vid46;
 public class QueueMain {
     public static void main(String[] args) throws Exception {
        // CustomQueue queue = new CustomQueue();
-        CircularQueue queue = new CircularQueue();
+        CircularQueue_6 queue = new CircularQueue_6();
 
         queue.insert(3);
         queue.insert(6);
